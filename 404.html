@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Corporate Volunteer Portal</title>
+  </head>
+  <body>
+    <script>
+      const basePath = '/corporate-volunteer-portal'
+      const redirectPath =
+        basePath +
+        '/' +
+        window.location.pathname.slice(basePath.length + 1) +
+        window.location.search +
+        window.location.hash
+
+      sessionStorage.setItem('gh-pages-path', redirectPath)
+      window.location.replace(basePath + '/')
+    </script>
+  </body>
+</html>
